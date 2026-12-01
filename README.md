@@ -12,3 +12,5 @@ An animated robot eyes display for the **ESP32-C3** simulated in Wokwi. Pressing
 - **OLED `SCL`** → `GPIO 9`
 - **OLED `VCC` / `GND`** → `3V3` / `GND`
 - **Pushbutton** → `GPIO 3` and `GND`
+
+link to wokwi: https://wokwi.com/projects/482220003629488129
